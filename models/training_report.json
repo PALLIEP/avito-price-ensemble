@@ -1,0 +1,58 @@
+{
+  "configuration": {
+    "seed": 42,
+    "folds": 3,
+    "torch_device": "cpu",
+    "device_name": "CPU",
+    "epochs_original_cnn": 9,
+    "epochs_context_cnn": 10,
+    "catboost_trees": 450,
+    "logistic_epochs": 230,
+    "batch_size": 32,
+    "threads": 8,
+    "versions": {
+      "torch": "2.15.0+xpu",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "catboost": "1.2.10"
+    },
+    "data_sha256": "d0ec04cd9b3329ef0745df4a60d0b55197f927bbfa98aa26cb8ab2321e1590ed",
+    "code_sha256": "ff2ee8ac076da8ab3a055b5755d90d8ab278e29a3c4445133bf24f9d68ce0e86"
+  },
+  "labeled_data": {
+    "input_rows": 23497,
+    "unique_dialogue_groups": 23485,
+    "conflicting_groups_excluded": 3,
+    "duplicate_rows_removed": 12,
+    "labeled_chats_used": 23482
+  },
+  "cross_fold_diagnostic": {
+    "macro_f1": 0.8267854951543057,
+    "verticals": {
+      "Goods": {
+        "P": 2225,
+        "T": 2236,
+        "C": 2014,
+        "f1": 0.9029365613091235
+      },
+      "Transport": {
+        "P": 3623,
+        "T": 3700,
+        "C": 3319,
+        "f1": 0.9064591014611498
+      },
+      "Realty": {
+        "P": 1482,
+        "T": 1496,
+        "C": 1242,
+        "f1": 0.8341168569509738
+      },
+      "Services": {
+        "P": 711,
+        "T": 606,
+        "C": 437,
+        "f1": 0.6636294608959757
+      }
+    }
+  }
+}

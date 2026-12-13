@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.training_state/
+data/
+train.csv
+val.csv
+test.csv
+answer.csv
+*.csv.tmp
+*.zip
+*.log
